@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\J.A.R.V.I.S-master\\.venv\\Scripts\\python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}\\J.A.R.V.I.S-master"
+  ],
+  "python.terminal.activateEnvironment": true
+}
